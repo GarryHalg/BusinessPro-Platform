@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">BusinessPro Platform</string>
+    <string name="welcome_message">Добро пожаловать в BusinessPro Platform</string>
+
+    <!-- Common -->
+    <string name="loading">Загрузка...</string>
+    <string name="error">Ошибка</string>
+    <string name="retry">Повторить</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Редактировать</string>
+    <string name="back">Назад</string>
+    <string name="next">Далее</string>
+    <string name="done">Готово</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">BusinessPro Platform</string>
+    <string name="welcome_subtitle">Управляйте бизнесом эффективно</string>
+    <string name="manager_mode">Режим руководства</string>
+    <string name="worker_mode">Режим работника</string>
+    <string name="exit">Выход</string>
+
+    <!-- Registration -->
+    <string name="register_company">Регистрация компании</string>
+    <string name="invite_code">Инвайт-код</string>
+    <string name="company_name">Название компании</string>
+    <string name="industry">Отрасль</string>
+    <string name="owner_name">ФИО руководителя</string>
+    <string name="email">Email</string>
+    <string name="phone">Телефон</string>
+    <string name="register">Зарегистрировать</string>
+
+    <!-- Login -->
+    <string name="login">Вход</string>
+    <string name="password">Пароль</string>
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="remember_me">Запомнить меня</string>
+
+    <!-- Validation -->
+    <string name="field_required">Это поле обязательно</string>
+    <string name="invalid_email">Некорректный email</string>
+    <string name="invalid_phone">Некорректный телефон</string>
+    <string name="min_length">Минимум %d символов</string>
+
+    <!-- Errors -->
+    <string name="network_error">Ошибка сети</string>
+    <string name="server_error">Ошибка сервера</string>
+    <string name="unknown_error">Неизвестная ошибка</string>
+</resources>
